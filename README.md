@@ -29,7 +29,7 @@ There are only two additions, and neither changes normal movement:
 
 ## Playing on a Quest 2/3
 
-**Option A: GitHub Pages (HTTPS, nothing to install).** Open the GitHub Pages URL of this repo in the Quest Browser, then press **ENTER VR**.
+**Option A: GitHub Pages (HTTPS, nothing to install).** Open **https://wx1935393.github.io/ape-climb-vr/** in the Quest Browser, then press **ENTER VR**.
 
 **Option B: from the PC over USB.**
 ```sh
