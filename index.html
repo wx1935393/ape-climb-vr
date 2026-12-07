@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ape Climb VR</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #9fd3ff; font-family: system-ui, sans-serif; }
+  canvas { display: block; }
+  #ui { position: fixed; left: 50%; bottom: 40px; transform: translateX(-50%); text-align: center; color: #fff; text-shadow: 0 1px 3px #0008; }
+  #enter { font: bold 22px system-ui, sans-serif; padding: 14px 36px; border: 2px solid #fff; border-radius: 10px; background: #1d2433cc; color: #fff; cursor: pointer; }
+  #enter:disabled { opacity: .45; cursor: default; }
+  #status { margin-top: 10px; font-size: 15px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<div id="ui">
+  <button id="enter" disabled>ENTER VR</button>
+  <div id="status">Checking WebXR…</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

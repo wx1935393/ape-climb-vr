@@ -1,0 +1,20 @@
+{
+  "name": "ape-climb-vr",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/physics.test.mjs",
+    "test:e2e": "node test/e2e.browser.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "iwer": "^2.9.2",
+    "playwright": "^1.65.2",
+    "three": "^0.187.0"
+  }
+}
